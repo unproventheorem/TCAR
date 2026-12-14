@@ -1,0 +1,89 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact - Twin Cities Animal Rescue</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="volunteer.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="index.html">
+      <img src="rescue-logo_c.png" width="45" height="45">
+      Twin Cities Animal Rescue
+    </a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="section">
+  <div class="container">
+    <h1>Contact Us</h1>
+    <p>Fill out this form if you want to volunteer, foster, or learn about adoption.</p>
+
+    <form id="interest-form" action="#" method="post">
+      <p>Fields marked with * are required.</p>
+      <label for="name">Name *</label>
+      <input type="text" id="name" name="name" required autocomplete="name" aria-describedby="name-error">
+      <p class="field-error" id="name-error" aria-live="polite"></p>
+
+      <label for="email">Email *</label>
+      <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-error">
+      <p class="field-error" id="email-error" aria-live="polite"></p>
+
+      <label for="interest">Which role interests you most? *</label>
+      <select id="interest" name="interest" required aria-describedby="interest-error interest-details">
+        <option value="">Choose one</option>
+        <option value="volunteer">Volunteer</option>
+        <option value="foster">Foster</option>
+        <option value="adoption">Adoption Information</option>
+      </select>
+      <p class="field-error" id="interest-error" aria-live="polite"></p>
+      <p class="interest-details" id="interest-details" aria-live="polite"></p>
+
+      <div id="volunteer-options" hidden>
+        <label for="volunteer-role">Preferred volunteer activity (optional)</label>
+        <select id="volunteer-role" name="volunteer-role" disabled>
+          <option value="">Choose an activity</option>
+        </select>
+      </div>
+      <p class="form-hint" id="storage-status" role="status"></p>
+
+      <label for="availability">Availability</label>
+      <input type="text" id="availability" name="availability">
+
+      <label for="experience">Experience With Pets</label>
+      <textarea id="experience" name="experience"></textarea>
+
+      <label for="message">Short Message * (at least 10 characters)</label>
+      <textarea id="message" name="message" required aria-describedby="message-error"></textarea>
+      <p class="field-error" id="message-error" aria-live="polite"></p>
+
+      <button type="submit">Submit</button>
+      <p id="form-status" role="status"></p>
+    </form>
+
+    <h2>Service Area</h2>
+    <p>We serve the Twin Cities area and neighboring counties.</p>
+
+    <h2>Office Hours</h2>
+    <p>Monday-Saturday: 8 AM - 5 PM</p>
+    <p>Sunday: Closed</p>
+    <h2>A message from our Director</h2>
+    <audio controls>
+      <source src="rescue-message_c.mp3" type="audio/mpeg">
+      Your browser can't play this audio file.
+    </audio>
+  </div>
+</div>
+</main>
+</body>
+</html>
